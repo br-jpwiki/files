@@ -6,12 +6,12 @@ var PageSetting = new Object();
 PageSetting.getParent = true;
 PageSetting.currentParam = decodeURIExtension(document.referrer);
 if ((!PageSetting.currentParam)||(new URL(PageSetting.currentParam).pathname.length<=1)) {
-    PageSetting.currentParam = "http://japan-backrooms-sandbox.wikidot.com/draft-list";
+    PageSetting.currentParam = "https://japan-backrooms-sandbox.wikidot.com/draft-list";
     PageSetting.getParent = false;
 }
 PageSetting.myPage = (function () {
-    var tmpURL = PageSetting.currentParam.split("http://").join("").split("/");
-    return "http://" + tmpURL[0] + "/" + tmpURL[1];
+    var tmpURL = PageSetting.currentParam.split("https://").join("").split("/");
+    return "https://" + tmpURL[0] + "/" + tmpURL[1];
 })();
 PageSetting.currentParam = PageSetting.currentParam.split(PageSetting.myPage).join("");
 PageSetting.OrderParam = "";
