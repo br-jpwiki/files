@@ -1,6 +1,6 @@
 @charset "utf-8";
 
-@import url('https://scp-jp.wdfiles.com/local--files/component:theme/font-bauhaus.css');
+/*@import url('https://scp-jp.wdfiles.com/local--files/component:theme/font-bauhaus.css');*/
 @import url('https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css');
 @import url('https://cdnjs.cloudflare.com/ajax/libs/cc-icons/1.2.1/css/cc-icons.min.css');
 
@@ -111,7 +111,8 @@ body {
 }
 
 div#container-wrap {
-    background: url(https://scp-jp.wdfiles.com/local--files/component:theme/body_bg.png) top left repeat-x;
+    background: #400;
+    /*background: url(https://scp-jp.wdfiles.com/local--files/component:theme/body_bg.png) top left repeat-x;*/
 }
 
 /* HEADER */
@@ -120,7 +121,7 @@ div#container-wrap {
     position: relative;
     z-index: 10;
     padding-bottom: 22px; /* FOR MENU */
-    background: url(https://scp-jp.wdfiles.com/local--files/component:theme/logo.png) 10px 40px no-repeat;
+    /*background: url(https://scp-jp.wdfiles.com/local--files/component:theme/logo.png) 10px 40px no-repeat;*/
 }
 
 #search-top-box {
@@ -412,9 +413,11 @@ div#container-wrap {
 #side-bar div.menu-item.sub-item {
 }
 
+/*
 #side-bar .collapsible-block-folded {
     background: url(https://scp-jp.wdfiles.com/local--files/nav:side/expand.png) 0 2px no-repeat;
 }
+*/
 
 #side-bar .collapsible-block-link {
     margin-left: 15px;
@@ -594,7 +597,8 @@ div.sexy-box div.image-container img {
 
 .content-panel .panel-body {
     padding: 5px 10px;
-    background: #fff9f0 url(https://scp-jp.wdfiles.com/local--files/component:theme/panel-bg-gradient-reverse.png) bottom repeat-x;
+    background: #fff9f0;
+    /*background: #fff9f0 url(https://scp-jp.wdfiles.com/local--files/component:theme/panel-bg-gradient-reverse.png) bottom repeat-x;*/
     /* box-shadow: 1px 2px 3px rgba(0,0,0,.2) inset */
 }
 
@@ -980,7 +984,7 @@ div.blockquote {
     -webkit-text-emphasis-style: dot;
 }
 
-/* For FireFox */
+/* For FireFox
 @-moz-document url-prefix() {
     .emph {
         /* For the environments which comply with CSS3. */
@@ -995,6 +999,7 @@ div.blockquote {
         background-size: 1em 1.3em, auto;
     }
 }
+*/
 
 /* For IE10 */
 @media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
